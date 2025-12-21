@@ -40,7 +40,7 @@ public class CryptoAnalyzerApp {
     }
 
     private void printWelcomeMessage() {
-        System.out.println("Аве, Цезарь! По шифруем?");
+        System.out.println("Аве, Цезарь! Шифруем?");
 
     }
 
