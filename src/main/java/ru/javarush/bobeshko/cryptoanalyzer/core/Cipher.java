@@ -8,8 +8,8 @@ import java.util.Arrays;
 
 public class Cipher {
 
-    private char[] alphabet;
-    private ValidationService validationService;
+    private final char[] alphabet;
+    private final ValidationService validationService;
 
     public Cipher(char[] alphabet, ValidationService validationService) {
         this.alphabet = alphabet;
